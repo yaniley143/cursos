@@ -1,0 +1,367 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Plataforma de cursos digitales SKZcurso: Aprende Excel, Word, PowerPoint, Canva y Programación Básica con lecciones interactivas.">
+    <meta name="author" content="SKZcurso">
+    <title>SKZcurso - Cursos Digitales</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="hero">
+        <nav class="top-banners">
+            <div class="top-banner-item">Cursos Destacados</div>
+            <div class="top-banner-item">Organizaciones</div>
+            <div class="top-banner-item">Aptitudes</div>
+        </nav>
+
+        <div class="header-contenido-titulo">
+            <h1 class="titulo-principal">SKZ CURSOS</h1>
+            <p class="subtitulo">Aprende herramientas esenciales para el mundo digital</p>
+        </div>
+
+        <div class="header-info-banner">
+            Cursos - Lecciones de contenido interactivo
+        </div>
+
+        <p class="lema cursiva">"El saber es la única propiedad que no puede ser transferida."</p>
+    </header>
+
+    <main class="contenedor-cursos">
+        <article class="tarjeta-curso excel">
+            <h2 class="titulo-curso" id="excel-toggle" aria-expanded="false" aria-controls="excel-contenido" role="button" tabindex="0">
+                Curso de Excel <span class="abrir-indicador">(Abrir)</span>
+            </h2>
+            <p class="descripcion-curso cursiva">Domina la herramienta fundamental para el análisis de datos.</p>
+            
+            <div id="excel-contenido" class="contenido-oculto" aria-labelledby="excel-toggle">
+                
+                <section class="modulo">
+                    <h3 id="modulo-1-toggle" aria-expanded="false" aria-controls="modulo-1-videos" role="button" tabindex="0">
+                        Módulo 1: Introducción y Fórmulas Básicas (7 Videos) <span class="modulo-indicador">(Abrir)</span>
+                    </h3>
+                    <div id="modulo-1-videos" class="contenido-modulo oculto">
+                        <ul class="video-lista">
+                            
+                            <li class="video-item">
+                                <p class="titulo-video cursiva" id="video-1-toggle" aria-expanded="false" aria-controls="video-1-contenedor" role="button" tabindex="0">
+                                    VIDEO 1: Configurar la barra de opciones de Excel y modo presentación <span class="ver-video-indicador">(Ver Video)</span>
+                                </p>
+                                <div id="video-1-contenedor" class="video-contenedor oculto">
+                                    <video controls loading="lazy"><source src="videos/1 video.mp4" type="video/mp4">Tu navegador no soporta videos.</video>
+                                </div>
+                            </li>
+
+                            <li class="video-item">
+                                <p class="titulo-video cursiva" id="video-2-toggle" aria-expanded="false" aria-controls="video-2-contenedor" role="button" tabindex="0">
+                                    VIDEO 2: Abriendo Excel por primera vez: Modos de ejecutar el programa <span class="ver-video-indicador">(Ver Video)</span>
+                                </p>
+                                <div id="video-2-contenedor" class="video-contenedor oculto">
+                                    <video controls loading="lazy"><source src="videos/2 video.mp4" type="video/mp4">Tu navegador no soporta videos.</video>
+                                </div>
+                            </li>
+
+                            <li class="video-item">
+                                <p class="titulo-video cursiva" id="video-3-toggle" aria-expanded="false" aria-controls="video-3-contenedor" role="button" tabindex="0">
+                                    VIDEO 3: Explorando la interfaz de Excel <span class="ver-video-indicador">(Ver Video)</span>
+                                </p>
+                                <div id="video-3-contenedor" class="video-contenedor oculto">
+                                    <video controls loading="lazy"><source src="videos/3 video.mp4" type="video/mp4">Tu navegador no soporta videos.</video>
+                                </div>
+                            </li>
+
+                            <li class="video-item">
+                                <p class="titulo-video cursiva" id="video-4-toggle" aria-expanded="false" aria-controls="video-4-contenedor" role="button" tabindex="0">
+                                    VIDEO 4: Configurar la barra de opciones de Excel y modo presentación <span class="ver-video-indicador">(Ver Video)</span>
+                                </p>
+                                <div id="video-4-contenedor" class="video-contenedor oculto">
+                                    <video controls loading="lazy"><source src="videos/4 video.mp4" type="video/mp4">Tu navegador no soporta videos.</video>
+                                </div>
+                            </li>
+
+                            <li class="video-item">
+                                <p class="titulo-video cursiva" id="video-5-toggle" aria-expanded="false" aria-controls="video-5-contenedor" role="button" tabindex="0">
+                                    VIDEO 5: Cómo sumar en Excel la función SUMA paso a paso muy fácil <span class="ver-video-indicador">(Ver Video)</span>
+                                </p>
+                                <div id="video-5-contenedor" class="video-contenedor oculto">
+                                    <video controls loading="lazy"><source src="videos/5 video.mp4" type="video/mp4">Tu navegador no soporta videos.</video>
+                                </div>
+                            </li>
+
+                            <li class="video-item">
+                                <p class="titulo-video cursiva" id="video-6-toggle" aria-expanded="false" aria-controls="video-6-contenedor" role="button" tabindex="0">
+                                    VIDEO 6: Cómo cambiar el formato de las celdas en Excel <span class="ver-video-indicador">(Ver Video)</span>
+                                </p>
+                                <div id="video-6-contenedor" class="video-contenedor oculto">
+                                    <video controls loading="lazy"><source src="videos/6 video.mp4" type="video/mp4">Tu navegador no soporta videos.</video>
+                                </div>
+                            </li>
+
+                            <li class="video-item">
+                                <p class="titulo-video cursiva" id="video-7-toggle" aria-expanded="false" aria-controls="video-7-contenedor" role="button" tabindex="0">
+                                    VIDEO 7: Cómo cambiar el formato de fecha en Excel <span class="ver-video-indicador">(Ver Video)</span>
+                                </p>
+                                <div id="video-7-contenedor" class="video-contenedor oculto">
+                                    <video controls loading="lazy"><source src="videos/7 video.mp4" type="video/mp4">Tu navegador no soporta videos.</video>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section class="modulo">
+                    <h3 id="modulo-2-toggle" aria-expanded="false" aria-controls="modulo-2-videos" role="button" tabindex="0">
+                        Módulo 2: Tablas y Gráficos (4 Videos) <span class="modulo-indicador">(Abrir)</span>
+                    </h3>
+                    <div id="modulo-2-videos" class="contenido-modulo oculto">
+                        <ul class="video-lista">
+                            <li class="video-item">
+                                <p class="titulo-video cursiva" id="video-8-toggle" aria-expanded="false" aria-controls="video-8-contenedor" role="button" tabindex="0">
+                                    VIDEO 8: Copiar hoja en Excel y cambiar formato de celdas [Personalizado] <span class="ver-video-indicador">(Ver Video)</span>
+                                </p>
+                                <div id="video-8-contenedor" class="video-contenedor oculto">
+                                    <video controls loading="lazy"><source src="videos/8 video.mp4" type="video/mp4">Tu navegador no soporta videos.</video>
+                                </div>
+                            </li>
+                            <li class="video-item">
+                                <p class="titulo-video cursiva" id="video-9-toggle" aria-expanded="false" aria-controls="video-9-contenedor" role="button" tabindex="0">
+                                    VIDEO 9: Referencias relativas y absolutas en Excel [Con ejemplo práctico] <span class="ver-video-indicador">(Ver Video)</span>
+                                </p>
+                                <div id="video-9-contenedor" class="video-contenedor oculto">
+                                    <video controls loading="lazy"><source src="videos/9 video.mp4" type="video/mp4">Tu navegador no soporta videos.</video>
+                                </div>
+                            </li>
+                            <li class="video-item">
+                                <p class="titulo-video cursiva" id="video-10-toggle" aria-expanded="false" aria-controls="video-10-contenedor" role="button" tabindex="0">
+                                    VIDEO 10: Estructura de las funciones en Excel <span class="ver-video-indicador">(Ver Video)</span>
+                                </p>
+                                <div id="video-10-contenedor" class="video-contenedor oculto">
+                                    <video controls loading="lazy"><source src="videos/10 video.mp4" type="video/mp4">Tu navegador no soporta videos.</video>
+                                </div>
+                            </li>
+                            <li class="video-item">
+                                <p class="titulo-video cursiva" id="video-11-toggle" aria-expanded="false" aria-controls="video-11-contenedor" role="button" tabindex="0">
+                                    VIDEO 11: Funciones promedio, max y min [Truco al final] <span class="ver-video-indicador">(Ver Video)</span>
+                                </p>
+                                <div id="video-11-contenedor" class="video-contenedor oculto">
+                                    <video controls loading="lazy"><source src="videos/11 video.mp4" type="video/mp4">Tu navegador no soporta videos.</video>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section class="modulo">
+                    <h3 id="modulo-3-toggle" aria-expanded="false" aria-controls="modulo-3-videos" role="button" tabindex="0">
+                        Módulo 3: Funciones Condicionales (3 Videos) <span class="modulo-indicador">(Abrir)</span>
+                    </h3>
+                    <div id="modulo-3-videos" class="contenido-modulo oculto">
+                        <ul class="video-lista">
+                            <li class="video-item">
+                                <p class="titulo-video cursiva" id="video-12-toggle" aria-expanded="false" aria-controls="video-12-contenedor" role="button" tabindex="0">
+                                    VIDEO 12: Crear tabla básica en Excel. Imprimir en PDF y cambiar tamaño de filas y columnas <span class="ver-video-indicador">(Ver Video)</span>
+                                </p>
+                                <div id="video-12-contenedor" class="video-contenedor oculto">
+                                    <video controls loading="lazy"><source src="videos/12 video.mp4" type="video/mp4">Tu navegador no soporta videos.</video>
+                                </div>
+                            </li>
+                            <li class="video-item">
+                                <p class="titulo-video cursiva" id="video-13-toggle" aria-expanded="false" aria-controls="video-13-contenedor" role="button" tabindex="0">
+                                    VIDEO 13: Guardar libros de Excel como PDF, añadir encabezados y área de impresión <span class="ver-video-indicador">(Ver Video)</span>
+                                </p>
+                                <div id="video-13-contenedor" class="video-contenedor oculto">
+                                    <video controls loading="lazy"><source src="videos/13 video.mp4" type="video/mp4">Tu navegador no soporta videos.</video>
+                                </div>
+                            </li>
+                            <li class="video-item">
+                                <p class="titulo-video cursiva" id="video-14-toggle" aria-expanded="false" aria-controls="video-14-contenedor" role="button" tabindex="0">
+                                    VIDEO 14: Cómo insertar un gráfico de barras [Dos métodos distintos] <span class="ver-video-indicador">(Ver Video)</span>
+                                </p>
+                                <div id="video-14-contenedor" class="video-contenedor oculto">
+                                    <video controls loading="lazy"><source src="videos/14 video.mp4" type="video/mp4">Tu navegador no soporta videos.</video>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section class="modulo">
+                    <h3 id="modulo-4-toggle" aria-expanded="false" aria-controls="modulo-4-videos" role="button" tabindex="0">
+                        Módulo 4: Tablas Dinámicas (3 Videos) <span class="modulo-indicador">(Abrir)</span>
+                    </h3>
+                    <div id="modulo-4-videos" class="contenido-modulo oculto">
+                        <ul class="video-lista">
+                            <li class="video-item">
+                                <p class="titulo-video cursiva" id="video-15-toggle" aria-expanded="false" aria-controls="video-15-contenedor" role="button" tabindex="0">
+                                    VIDEO 15: Cómo crear una ventana emergente en Excel [MsgBox] <span class="ver-video-indicador">(Ver Video)</span>
+                                </p>
+                                <div id="video-15-contenedor" class="video-contenedor oculto">
+                                    <video controls loading="lazy"><source src="videos/15 video.mp4" type="video/mp4">Tu navegador no soporta videos.</video>
+                                </div>
+                            </li>
+                            <li class="video-item">
+                                <p class="titulo-video cursiva" id="video-16-toggle" aria-expanded="false" aria-controls="video-16-contenedor" role="button" tabindex="0">
+                                    VIDEO 16: Cómo crear un calendario en Excel en menos de 10 segundos <span class="ver-video-indicador">(Ver Video)</span>
+                                </p>
+                                <div id="video-16-contenedor" class="video-contenedor oculto">
+                                    <video controls loading="lazy"><source src="videos/16 video.mp4" type="video/mp4">Tu navegador no soporta videos.</video>
+                                </div>
+                            </li>
+                            <li class="video-item">
+                                <p class="titulo-video cursiva" id="video-17-toggle" aria-expanded="false" aria-controls="video-17-contenedor" role="button" tabindex="0">
+                                    VIDEO 17: Cómo eliminar duplicados en Excel [Fácil] <span class="ver-video-indicador">(Ver Video)</span>
+                                </p>
+                                <div id="video-17-contenedor" class="video-contenedor oculto">
+                                    <video controls loading="lazy"><source src="videos/17 video.mp4" type="video/mp4">Tu navegador no soporta videos.</video>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section class="modulo">
+                    <h3 id="modulo-5-toggle" aria-expanded="false" aria-controls="modulo-5-videos" role="button" tabindex="0">
+                        Módulo 5: Automatización Básica (4 Videos) <span class="modulo-indicador">(Abrir)</span>
+                    </h3>
+                    <div id="modulo-5-videos" class="contenido-modulo oculto">
+                        <ul class="video-lista">
+                            <li class="video-item">
+                                <p class="titulo-video cursiva" id="video-18-toggle" aria-expanded="false" aria-controls="video-18-contenedor" role="button" tabindex="0">
+                                    VIDEO 18: ¿¿Todavía haces así las tablas en Excel?? <span class="ver-video-indicador">(Ver Video)</span>
+                                </p>
+                                <div id="video-18-contenedor" class="video-contenedor oculto">
+                                    <video controls loading="lazy"><source src="videos/18 video.mp4" type="video/mp4">Tu navegador no soporta videos.</video>
+                                </div>
+                            </li>
+                            <li class="video-item">
+                                <p class="titulo-video cursiva" id="video-19-toggle" aria-expanded="false" aria-controls="video-19-contenedor" role="button" tabindex="0">
+                                    VIDEO 19: Función concatenar en Excel cómo unir texto y fechas en una celda <span class="ver-video-indicador">(Ver Video)</span>
+                                </p>
+                                <div id="video-19-contenedor" class="video-contenedor oculto">
+                                    <video controls loading="lazy"><source src="videos/19 video.mp4" type="video/mp4">Tu navegador no soporta videos.</video>
+                                </div>
+                            </li>
+                            <li class="video-item">
+                                <p class="titulo-video cursiva" id="video-20-toggle" aria-expanded="false" aria-controls="video-20-contenedor" role="button" tabindex="0">
+                                    VIDEO 20: Cómo usar el símbolo de dólar en Excel <span class="ver-video-indicador">(Ver Video)</span>
+                                </p>
+                                <div id="video-20-contenedor" class="video-contenedor oculto">
+                                    <video controls loading="lazy"><source src="videos/20 video.mp4" type="video/mp4">Tu navegador no soporta videos.</video>
+                                </div>
+                            </li>
+                            <li class="video-item">
+                                <p class="titulo-video cursiva" id="video-21-toggle" aria-expanded="false" aria-controls="video-21-contenedor" role="button" tabindex="0">
+                                    VIDEO 21: Contar celdas con texto en una tabla con filtros - Subtotales <span class="ver-video-indicador">(Ver Video)</span>
+                                </p>
+                                <div id="video-21-contenedor" class="video-contenedor oculto">
+                                    <video controls loading="lazy"><source src="videos/21 video.mp4" type="video/mp4">Tu navegador no soporta videos.</video>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+        </article>
+
+        <article class="tarjeta-curso word">
+            <h2 class="titulo-curso">Curso de Word</h2>
+            <p class="descripcion-curso cursiva">Crea documentos profesionales con formato avanzado.</p>
+        </article>
+
+        <article class="tarjeta-curso powerpoint">
+            <h2 class="titulo-curso">Curso de PowerPoint</h2>
+            <p class="descripcion-curso cursiva">Diseña presentaciones impactantes y dinámicas.</p>
+        </article>
+
+        <article class="tarjeta-curso canva">
+            <h2 class="titulo-curso">Curso de Canva</h2>
+            <p class="descripcion-curso cursiva">Diseño gráfico fácil y rápido para redes sociales y más.</p>
+        </article>
+
+        <article class="tarjeta-curso programacion">
+            <h2 class="titulo-curso">Curso de Programación Básica</h2>
+            <p class="descripcion-curso cursiva">Aprende la lógica fundamental de la programación.</p>
+        </article>
+
+    </main>
+
+    <script>
+        
+        document.getElementById('excel-toggle').addEventListener('click', function() {
+            var contenido = document.getElementById('excel-contenido');
+            var indicador = this.querySelector('.abrir-indicador');
+            var otrasTarjetas = document.querySelectorAll('.tarjeta-curso:not(.excel)'); 
+            var isExpanded = this.getAttribute('aria-expanded') === 'true';
+
+            if (!isExpanded) {
+            
+                contenido.style.display = 'block';
+                indicador.textContent = '(Cerrar)';
+                this.setAttribute('aria-expanded', 'true');
+                
+                
+                otrasTarjetas.forEach(function(tarjeta) {
+                    tarjeta.classList.add('ocultar-tarjeta');
+                });
+                
+            } else { 
+                
+                contenido.style.display = 'none';
+                indicador.textContent = '(Abrir)';
+                this.setAttribute('aria-expanded', 'false');
+
+               
+                otrasTarjetas.forEach(function(tarjeta) {
+                    tarjeta.classList.remove('ocultar-tarjeta');
+                });
+            }
+        });
+
+
+        
+        document.querySelectorAll('.modulo h3').forEach(function(moduloToggle) {
+            moduloToggle.addEventListener('click', function() {
+                var id = this.getAttribute('aria-controls');
+                var contenido = document.getElementById(id);
+                var indicador = this.querySelector('.modulo-indicador');
+                var isExpanded = this.getAttribute('aria-expanded') === 'true';
+
+                if (!isExpanded) {
+                    contenido.style.display = 'flex'; 
+                    indicador.textContent = '(Cerrar)';
+                    this.setAttribute('aria-expanded', 'true');
+                } else {
+                    contenido.style.display = 'none';
+                    indicador.textContent = '(Abrir)';
+                    this.setAttribute('aria-expanded', 'false');
+                }
+            });
+        });
+
+
+        
+        document.querySelectorAll('.titulo-video').forEach(function(videoToggle) {
+            videoToggle.addEventListener('click', function() {
+                var id = this.getAttribute('aria-controls');
+                var contenedor = document.getElementById(id); 
+                var indicador = this.querySelector('.ver-video-indicador');
+                var isExpanded = this.getAttribute('aria-expanded') === 'true';
+
+                if (!isExpanded) {
+                    contenedor.classList.remove('oculto');
+                    indicador.textContent = '(Ocultar Video)';
+                    this.setAttribute('aria-expanded', 'true');
+                } else {
+                    contenedor.classList.add('oculto');
+                    indicador.textContent = '(Ver Video)';
+                    this.setAttribute('aria-expanded', 'false');
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
